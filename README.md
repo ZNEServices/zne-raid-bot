@@ -1,2 +1,2 @@
-# zne-raid-bot
-Very first ZNE raider bot
+# Original ZNE Raid bot, Reuploaded with proper licensing
+# https://zne.breed.rip
